@@ -1,0 +1,63 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <EditText
+            android:id="@+id/edtAd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/kitap_adi" />
+
+        <EditText
+            android:id="@+id/edtYazar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/yazar" />
+
+        <EditText
+            android:id="@+id/edtSayfa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/sayfa_sayisi"
+            android:inputType="number" />
+
+        <RadioGroup
+            android:id="@+id/turGrubu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbRoman"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/roman"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rbTarih"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tarih" />
+
+            <RadioButton
+                android:id="@+id/rbKisisel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/kisisel" />
+
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnKaydet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/kaydet" />
+
+    </LinearLayout>
+</ScrollView>
