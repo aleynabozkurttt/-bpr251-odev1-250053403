@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Kitaplığım</string>
+    <string name="kimlik">BPR251 Ödev 1 | Aleyna Bozkurt | 250053403</string>
+    <string name="kitap_ekle">Kitap ekle</string>
+    <string name="kitap_adi">Kitap adı</string>
+    <string name="yazar">Yazar</string>
+    <string name="sayfa_sayisi">Sayfa sayısı</string>
+    <string name="okunan_sayfa">Okunan sayfa</string>
+    <string name="roman">Roman</string>
+    <string name="tarih">Tarih</string>
+    <string name="kisisel">Kişisel Gelişim</string>
+    <string name="kaydet">Kaydet</string>
+    <string name="guncelle">Güncelle</string>
+    <string name="sil">Kitabı sil</string>
+    <string name="bos_hata">Boş bırakılamaz</string>
+    <string name="sayfa_hata">Geçersiz sayfa sayısı</string>
+    <string name="baslanmadi">Henüz başlanmadı</string>
+    <string name="yildiz">★</string>
+    <string name="okundu">✓ Okundu %1$s</string>
+    <string name="ilerleme">%1$d / %2$d sayfa (%%%3$d)</string>
+</resources>
