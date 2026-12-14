@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My Library</string>
+    <string name="kitap_ekle">Add book</string>
+    <string name="kitap_adi">Book name</string>
+    <string name="yazar">Author</string>
+    <string name="sayfa_sayisi">Page count</string>
+    <string name="okunan_sayfa">Pages read</string>
+    <string name="kaydet">Save</string>
+    <string name="guncelle">Update</string>
+    <string name="sil">Delete book</string>
+    <string name="baslanmadi">Not started</string>
+</resources>
